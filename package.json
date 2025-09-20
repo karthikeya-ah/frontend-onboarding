@@ -5,12 +5,20 @@
   "scripts": {},
   "private": true,
   "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/icons-material": "^7.3.2",
+    "@mui/material": "^7.3.2",
+    "@mui/x-data-grid": "^8.11.3",
     "@react-router/node": "^7.2.0",
     "@react-router/serve": "^7.2.0",
+    "@reduxjs/toolkit": "^2.9.0",
     "isbot": "^4.4.0",
     "react": "19.0.0",
     "react-dom": "19.0.0",
-    "react-router": "^7.2.0"
+    "react-redux": "^9.2.0",
+    "react-router": "^7.2.0",
+    "react-router-dom": "6.29.0"
   },
   "devDependencies": {
     "@nx/js": "21.5.3",
